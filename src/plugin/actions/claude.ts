@@ -294,9 +294,7 @@ export default function (name: string) {
       drawClaudeLogo(ctx, context, isDead);
 
       const timeStr = fiveHour?.reset_text?.match(/\d{2}:\d{2}$/)?.[0] ?? null;
-      const displayText = hasUsage
-        ? timeStr ? `${Math.round(percent)}% ${timeStr}` : `${Math.round(percent)}%`
-        : timeStr ?? '--';
+      const displayText = hasUsage ? (timeStr ? `${Math.round(percent)}% ${timeStr}` : `${Math.round(percent)}%`) : (timeStr ?? '--');
       ctx.fillStyle = isDead ? 'rgba(140,140,140,0.88)' : CLAUDE_LOGO_COLOR;
       ctx.textAlign = 'center';
       ctx.textBaseline = 'alphabetic';

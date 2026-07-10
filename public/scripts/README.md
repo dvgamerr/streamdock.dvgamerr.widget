@@ -33,7 +33,7 @@ scripts/
    or directly in the installed plugin folder if you only want a local change).
 2. Add an entry to the `bundledScripts` array in
    `src/pages/actions/powershell.vue` so it appears in the dropdown.
-3. Run `pnpm build` (the build step regenerates the matching `.vbs` launcher).
+3. Run `bun run build` (the build step regenerates the matching `.vbs` launcher).
 
 ## Verifying output
 

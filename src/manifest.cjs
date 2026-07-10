@@ -2,7 +2,7 @@
  * StreamDock Plugin Template V1.2.1 Documentation =>
  *
  *      1 => Hot reload support in dev environment => No need to restart server/software when modifying code (restart required for images/config files)!
- *      2 => Auto-package to plugin directory => Use pnpm dev/build to auto-package to plugin directory, no manual copy/delete needed.
+ *      2 => Auto-package to plugin directory => Use bun dev/build to auto-package to plugin directory, no manual copy/delete needed.
  *      3 => Data persistence with reactive views => Use v-model to bind settings values for two-way binding and data persistence!
  *      4 => Perfect integration with Naive UI component library => Adjustable themes, no style penetration needed, 90+ components to help you write less code.
  *

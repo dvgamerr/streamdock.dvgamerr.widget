@@ -3,23 +3,23 @@
 ### Install
 
 ```bash
-$ pnpm i
+$ bun install
 ```
 
 ### Development
 
 ```bash
-$ pnpm dev
+$ bun run dev
 ```
 
 ### Format
 
 ```bash
-$ pnpm format
+$ bun run format
 ```
 
 ### Build
 
 ```bash
-$ pnpm build
+$ bun run build
 ```
