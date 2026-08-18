@@ -590,14 +590,14 @@ use case นี้ต่างจาก market/weather data เพราะไ�
 
 ## Suggested Client Mapping
 
-| Action                | New Internal API                                          |
+| Action | New Internal API |
 | --------------------- | --------------------------------------------------------- | ---- |
-| `gold-price`          | `GET /api/v1/commodities/gold/spot?quote_currency=USD     | THB` |
-| `currency-rate`       | `GET /api/v1/forex/pairs/{from}-{to}`                     |
-| `stock-price`         | `GET /api/v1/stocks/{symbol}/quote?cost_basis=&quantity=` |
-| `air-quality`         | `GET /api/v1/air-quality?provider=iqair&location_slug=`   |
-| `weather`             | `GET /api/v1/weather?lat=&lon=&timezone=&precip_hours=6`  |
-| `network-diagnostics` | `POST /api/v1/network/ping`                               |
+| `gold-price` | `GET /api/v1/commodities/gold/spot?quote_currency=USD     | THB` |
+| `currency-rate` | `GET /api/v1/forex/pairs/{from}-{to}` |
+| `stock-price` | `GET /api/v1/stocks/{symbol}/quote?cost_basis=&quantity=` |
+| `air-quality` | `GET /api/v1/air-quality?provider=iqair&location_slug=` |
+| `weather` | `GET /api/v1/weather?lat=&lon=&timezone=&precip_hours=6` |
+| `network-diagnostics` | `POST /api/v1/network/ping` |
 
 ## Implementation Priorities
 
